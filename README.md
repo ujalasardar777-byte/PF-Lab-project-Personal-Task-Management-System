@@ -1,4 +1,4 @@
-# TaskFlow Pro
+# TaskFlow Pro - Personal Task and Project Management System
 Personal Task and Project Management System (first semester C++ project).
 ![TaskFlow Pro Screenshot](taskflow.jpg)
 ## Features
