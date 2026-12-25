@@ -1,7 +1,6 @@
 # TaskFlow Pro
 Personal Task and Project Management System (first semester C++ project).
-![Taskflow Pro Screenshot]
-(taskflow.jpg)
+![TaskFlow Pro Screenshot](taskflow.jpg)
 ## Features
 - Add, edit and delete tasks
 - Mark tasks as completed
